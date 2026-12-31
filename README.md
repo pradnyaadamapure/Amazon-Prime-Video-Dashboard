@@ -5,8 +5,10 @@
 # Amazon Prime Video Dashboard (Power BI)
 
 A single-page Power BI dashboard that explores the Amazon Prime Video catalogue: how many titles it has, how they split between movies and TV shows, and how they spread across ratings, genres, release years and countries.
+<p align="center">
+    <img src="amazon dashboard.png" alt="Amazon Prime Video logo">
 
-![Dashboard screenshot](amazon%20dashboard.png)
+</p>
 
 ## Contents
 
